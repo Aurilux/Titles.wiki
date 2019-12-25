@@ -14,7 +14,7 @@ EX: ``TitlesAPI.registerTitle("titles:opulent", TitleInfo.TitleRarity.RARE);``
 If you are going to be adding titles through another method (such as quest rewards in a questing mod) you still have to register them with the API, but you will have to handle triggering them yourself. To do so, use ``TitlesAPI.addTitle(player, titleKey)``
 
 # Title Archive
-Under the titles config folder is an ``archive_titles.json`` file. Titles specified in this file are available to purchase with Archive Fragments (which are found as dungeon loot).
+Under the titles config folder is an ``archive_titles.json`` file. Titles specified in this file are available to purchase with Archive Fragments (which are found as dungeon loot). The file has some titles defined by default, but feel free to remove them and add your own.
 
 # Commands
 There are two commands available in Titles. The usage goes like so ``/titles <add|remove> <playerName> <titleKey>``
