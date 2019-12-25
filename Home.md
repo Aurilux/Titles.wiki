@@ -3,7 +3,7 @@ Welcome to the Titles wiki! This wiki shows you how to add your own titles.
 # API
 Register custom titles by using ``TitlesAPI.registerTitle(titleKey, rarity)``.
 
-Rarity is an enum specified under the TitleInfo class. Your options are COMMON, UNCOMMON, and RARE. The UNIQUE rarity is reserved for myself for contributors. The rarity is optional and if you don't specify one it gets set to COMMON by default.
+Rarity is an enum specified under the TitleInfo class. Your options are COMMON, UNCOMMON, and RARE. The UNIQUE rarity is reserved for myself for contributors. The rarity is optional and if you don't specify one it gets set to COMMON by default. When you register your titles, as a rule of thumb, titles earned through normal advancements should be COMMON, goal advancements: UNCOMMON, and challenge advancements: RARE.
 
 The ``titleKey`` can be anything you want, but must have the text of "modId:" at the beginning. If it is to be triggered by completing an advancement, it must be the resource location for that advancement. For example: I register a title triggered by the minecraft story root advancement (the very first one you get by making a crafting table), with the key ``minecraft:story/root``. Since Titles automatically handles unlocking titles by advancements, when that advancement is triggered, it uses the advancement's id (which is the resource location) to find the title and add it to the player.
 
