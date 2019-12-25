@@ -1,0 +1,23 @@
+Welcome to the Titles wiki! This wiki details a few things for the Titles mod.
+
+# Adding your own Titles
+There are two ways to add your own titles.
+## API
+Register custom titles by using ``TitlesAPI.registerTitle(titleKey, rarity)``.
+
+Rarity is an enum specified under the TitleInfo class. Your options are COMMON, UNCOMMON, and RARE. The UNIQUE rarity is reserved for myself for contributors. The rarity is optional and if you don't specify one it gets set to COMMON by default.
+
+The ``titleKey`` can be anything you want, unless it is to be triggered by completing an advancement, in which case it must be the resource location for that advancement. For example: I register a title triggered by the minecraft story root advancement (the very first one you get by making a crafting table), with the key ``minecraft:story/root``. Since Titles automatically handles unlocking titles by advancements, when that advancement is triggered, it uses the advancement's id (which is the resource location) to find the title and add it to the player.
+
+The ``titleKey`` is also modified a bit to make the lang key for translation. "title." is adding to the beginning and all whitespace characters are replaced with "_", and non-word characters with ".". This means ``minecraft:story/root`` is converted to ``title.minecraft.story.root``.
+
+EX: ``TitlesAPI.registerTitle("titles:opulent", TitleInfo.TitleRarity.RARE);``
+
+If you are going to be adding titles through another method (such as quest rewards in a questing mod) you still have to register them with the API, but you will have to handle triggering them yourself. To do so, use ``TitlesAPI.addTitle(player, titleKey)``
+
+## Title Archive
+Under the titles config folder is an ``archive_titles.json`` file. Titles specified in this file are available to purchase with Archive Fragments (which are found as dungeon loot).
+
+# Commands
+There are two commands available in Titles. The usage goes like so ``/titles <add|remove> <playerName> <titleKey>``
+They are a bit self explanatory.
