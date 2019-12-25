@@ -1,6 +1,6 @@
 Welcome to the Titles wiki! This wiki shows you how to add your own titles.
 
-## API
+# API
 Register custom titles by using ``TitlesAPI.registerTitle(titleKey, rarity)``.
 
 Rarity is an enum specified under the TitleInfo class. Your options are COMMON, UNCOMMON, and RARE. The UNIQUE rarity is reserved for myself for contributors. The rarity is optional and if you don't specify one it gets set to COMMON by default.
@@ -13,7 +13,7 @@ EX: ``TitlesAPI.registerTitle("titles:opulent", TitleInfo.TitleRarity.RARE);``
 
 If you are going to be adding titles through another method (such as quest rewards in a questing mod) you still have to register them with the API, but you will have to handle triggering them yourself. To do so, use ``TitlesAPI.addTitle(player, titleKey)``
 
-## Title Archive
+# Title Archive
 Under the titles config folder is an ``archive_titles.json`` file. Titles specified in this file are available to purchase with Archive Fragments (which are found as dungeon loot).
 
 # Commands
