@@ -1,7 +1,5 @@
-Welcome to the Titles wiki! This wiki details a few things for the Titles mod.
+Welcome to the Titles wiki! This wiki shows you how to add your own titles.
 
-# Adding your own Titles
-There are two ways to add your own titles.
 ## API
 Register custom titles by using ``TitlesAPI.registerTitle(titleKey, rarity)``.
 
