@@ -18,10 +18,10 @@ If they do already have json files, you can easily edit them to suite your needs
 
 To unlock quest titles as a modpack maker, it is easiest for you to use to use the commands. Look at the home page for details about commands.
 
-##Complete Example
+## Complete Example
 I have an advancement called "Spelunker". When I register it, Minecraft creates an advancement id. In this case it is ``titles:spelunker``. There are two things you need to do with this in order to add a title.
 
-###Register your title
+### Register your title
 With code:
 Format: ``TitlesAPI.registerTitle(<modid>:<advancementId>, TitleInfo.TitleRarity.<rarity>)``
 EX: ``TitlesAPI.registerTitle("titles:opulent", TitleInfo.TitleRarity.RARE);``
@@ -35,6 +35,6 @@ With json:
 }
 ```
 
-###Add the proper entry to your lang file
+### Add the proper entry to your lang file
 Format: title.<modid>.<advancementId>=<title>
 EX: title.titles.spelunker=Spelunker
