@@ -9,7 +9,8 @@ You have two options with the usual way of earning titles. By far the simplest a
 ## Mod Author
 You can make a json named with your modid, put it in your resources, then copy it over to the Titles config directory. Or in your code you can go through the API:
 
-Register custom titles by using ``TitlesAPI.registerTitle(<modid>:<advancementId>, TitleInfo.TitleRarity.<rarity>)``
+Register custom titles by using:
+``TitlesAPI.registerTitle(<modid>:<advancementId>, TitleInfo.TitleRarity.<rarity>)``
 EX: ``TitlesAPI.registerTitle("titles:opulent", TitleInfo.TitleRarity.RARE);``
 
 If you are going to be unlocking titles through another method (such as quest rewards in a questing mod) you still have to register them with the API, but you will have to handle triggering them yourself. To do so, use ``TitlesAPI.addTitleToPlayer(player, titleKey)``
