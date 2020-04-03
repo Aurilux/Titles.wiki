@@ -1,21 +1,9 @@
 Welcome to the Titles wiki! This wiki shows you how to add your own titles.
 
-# API
-Register custom titles by using ``TitlesAPI.registerTitle(titleKey, rarity)``.
-
-Rarity is an enum specified under the TitleInfo class. Your options are COMMON, UNCOMMON, and RARE. The UNIQUE rarity is reserved for myself for contributors. The rarity is optional and if you don't specify one it gets set to COMMON by default. When you register your titles, as a rule of thumb, titles earned through normal advancements should be COMMON, goal advancements: UNCOMMON, and challenge advancements: RARE.
-
-The ``titleKey`` must be in this format: ``modid:keyString``, where ``modid`` is your mod id and ``keyString`` is your custom string that is unique to this title. If it is to be triggered by completing an advancement, it must be the resource location for that advancement. For example: I register a title triggered by the minecraft story root advancement (the very first one you get by making a crafting table), with the key ``minecraft:story/root``. Since Titles automatically handles unlocking titles by advancements, when that advancement is triggered, it uses the advancement's id (which is the resource location) to find the title and add it to the player.
-
-The ``titleKey`` is also modified a bit to make the lang key for translation. "title." is added to the beginning, all whitespace characters are replaced with "_", and non-word characters with ".". This means ``minecraft:story/root`` is converted to ``title.minecraft.story.root``.
-
-EX: ``TitlesAPI.registerTitle("titles:opulent", TitleInfo.TitleRarity.RARE);``
-
-If you are going to be adding titles through another method (such as quest rewards in a questing mod) you still have to register them with the API, but you will have to handle triggering them yourself. To do so, use ``TitlesAPI.addTitleToPlayer(player, titleKey)``
-
-# Title Archive
-Under the titles config folder is an ``archive_titles.json`` file. Titles specified in this file are available to purchase with Archive Fragments (which are found as dungeon loot). The file has some titles defined by default, but feel free to remove them and add your own.
-
 # Commands
 There are two commands available in Titles. The usage goes like so ``/titles <add|remove> <playerName> <titleKey>``
 They are a bit self explanatory.
+
+# Title Archive and Fragments
+Combining a book with an archive fragment (which can be found as loot in certain loot chests) with give you the Title Archive. You need archive fragments to purchase titles available with this item. In order to add your fragments to the archive, shift-right-click with the fragments in the inventory slot to the right of the archive. If you shift-right-click with an empty slot to the right, it will spit out up to an entire stack of the fragments you have put in, that way if you manage to purchase all of the titles available, you can get your extra fragments to turn into paper. Speaking of which there is a recipe to turn extra archive fragments into paper.
+
