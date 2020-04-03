@@ -1,9 +1,9 @@
 There are two ways you can add your own titles. Depending on how your want them earned, determines the options you have to add them.
 
-#Title Archive
+# Title Archive
 Under the titles config folder is an ``archive_titles.json`` file. Titles specified in this file are available to purchase with archive fragments (which are found as dungeon loot). The file has some titles defined by default, but feel free to remove them and add your own. Changing the json file is the only way to add archive titles at the moment.
 
-#Unlockable Titles
+# Unlockable Titles
 You have two options with the usual way of earning titles. There is now a json file in the Titles config directory that you can change, though unless your modpack needs to I would suggest leaving the default titles there.
 
 Your other option is through the API, which is primarily for mod authors to add their own titles.
