@@ -36,5 +36,5 @@ With json:
 ```
 
 ### Add the proper entry to your lang file
-Format: title.<modid>.<advancementId>=<title>
-EX: title.titles.spelunker=Spelunker
+Format: ``title.<modid>.<advancementId>=<title>``
+EX: ``title.titles.spelunker=Spelunker``
