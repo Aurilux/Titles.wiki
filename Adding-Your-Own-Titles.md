@@ -7,11 +7,7 @@ Under the titles config folder is an ``archive_titles.json`` file. Titles specif
 You have two options with the usual way of earning titles. By far the simplest and easiest way is to make your own json file in the Titles config directory. Titles will read each json and load the titles listed. Titles also automatically unlocks titles attached to advancements. Alternative ways are listed below.
 
 ## Mod Author
-You can make a json named with your modid, put it in your resources, then copy it over to the Titles config directory. Or in your code you can go through the API:
-
-Register custom titles by using:
-``TitlesAPI.registerTitle(<modid>:<advancementId>, TitleInfo.TitleRarity.<rarity>)``
-EX: ``TitlesAPI.registerTitle("titles:opulent", TitleInfo.TitleRarity.RARE);``
+You can make a json named with your modid, put it in your resources, then copy it over to the Titles config directory. Or in your code you can go through the API.
 
 If you are going to be unlocking titles through another method (such as quest rewards in a questing mod) you still have to register them with the API, but you will have to handle triggering them yourself. To do so, use ``TitlesAPI.addTitleToPlayer(player, titleKey)``
 
@@ -20,4 +16,25 @@ If you want to make titles for mods that don't already have them, or working wit
 
 If they do already have json files, you can easily edit them to suite your needs.
 
-To unlock quest titles as a modpack maker, it is easiest for you to use to use the commands. Look at the home page on details about commands.
+To unlock quest titles as a modpack maker, it is easiest for you to use to use the commands. Look at the home page for details about commands.
+
+##Complete Example
+I have an advancement called "Spelunker". When I register it, Minecraft creates an advancement id. In this case it is ``titles:spelunker``. There are two things you need to do with this in order to add a title.
+
+###Register your title
+With code:
+Format: ``TitlesAPI.registerTitle(<modid>:<advancementId>, TitleInfo.TitleRarity.<rarity>)``
+EX: ``TitlesAPI.registerTitle("titles:opulent", TitleInfo.TitleRarity.RARE);``
+
+With json:
+```
+{
+   "COMMON": [
+      "spelunker"
+   ]
+}
+```
+
+###Add the proper entry to your lang file
+Format: title.<modid>.<advancementId>=<title>
+EX: title.titles.spelunker=Spelunker
