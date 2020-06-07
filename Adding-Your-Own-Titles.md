@@ -14,7 +14,9 @@ If you are going to be unlocking titles through another method (such as quest re
 ## Modpack Maker
 If you want to make titles for mods that don't already have them, or working with Triumph, simply create a new json in the Titles config directory with the mod's modid and follow the format in the default minecraft.json and titles.json.
 
-If they do already have json files, you can easily edit them to suite your needs.
+If they do already have json files, you can easily edit them to suit your needs.
+
+NOTE: You will have to add you own resourcepack with a language file to translate the titles you will be making.
 
 To unlock quest titles as a modpack maker, it is easiest for you to use to use the commands. Look at the home page for details about commands.
 
