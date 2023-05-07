@@ -1,7 +1,7 @@
 If your titles aren't showing up in-game, here a a few common examples that could be the cause.
 
 # Comments in the title json
-Unlike Java (the programming language in which Minecraft is written in), json doesn't have a comment syntax. In Java, lines that start with "//", or are surrounded by "*/ /*", aren't read by the language compiler and are there just for humans to understand, often to leaves themselves notes.
+Unlike Java (the programming language in which Minecraft is written in), json doesn't have a comment syntax. In Java, lines that start with "//", or are surrounded by "*/ /*", aren't read by the language compiler and are there just for humans to understand, often to leave themselves notes.
 ```java
 // Just prints the supplied string to the console
 // jsons don't like these comments
