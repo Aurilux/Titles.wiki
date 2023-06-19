@@ -58,7 +58,7 @@ Titles that are unlocked by completing a corresponding achievement.
 | Who is Cutting Onions? (nether/obtain_crying_obsidian)  | [Player], the Tear Jerker        | Common |
 | This Boat Has Legs (nether/ride_strider)  | [Player], the Strider Rider        | Common |
 | War Pigs (nether/loot_bastion)  | Raider [Player]        | Common |
-| Not Quite "Nine" Lives (nether/charge_respawn_anchor)  | Text        | Common |
+| Not Quite "Nine" Lives (nether/charge_respawn_anchor)  | [Player], the Prepared       | Common |
 | Local Brewery (nether/brew_potion)  | Brewer [Player]        | Common |
 | Beaconator (nether/create_full_beacon)  | [Player], the Architect        | Uncommon |
 | Return to Sender (nether/return_to_sender)  | [Player], the Mailman       | Rare |
