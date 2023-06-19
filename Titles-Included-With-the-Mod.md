@@ -80,8 +80,23 @@ These are achievement-unlocked titles for a small number of popular mods.
 ## Botania
 | Achievement | Title       | Rarity |
 | ----------- | ----------- | ------ |
-| Header      | Title       | 
-| Paragraph   | Text        |
+| Sky of Beginning      | Flower Picker [Player] | Common |
+| Noisy Lover Soul   | [Player], the Noisy       | Common |
+| Drop Pop Candy   | [Player], the Runechild       | Common |
+| Just Be Friends   | Spud Bud [Player]       | Common |
+| Romeo and Cinderella   | Matchmaker [Player]      | Common |
+| Imagination Forest   | Manaweaver [Player]       | Common |
+| Live Drive   | [Player], the Sparkling       | Common |
+| World Calling   | [Player], the Midgardian Trader | Common |
+| Heisei Cataclysm   | [Player], the Maddening      | Common |
+| Donut Hole   | [Player], the Wheel Spinner       | Common |
+| World's End Dancehall   | Light Treader [Player]      | Common |
+| At the Mercy of a Dream   | Gaia Slayer [Player]       | Rare |
+| Mythologia's End   | [Player], the Exhibitionist      | Rare |
+| That's Why I Baked Bread  | [Player], the Midgardian Baker      | Rare |
+| Invader Girl   | Stockpiler [Player]       | Rare |
+| Decorator   | [Player], the Rosy       | Rare |
+| A Fake, Fake Psychotropic   | [Player], the Babylonian       | Rare |
 ## Twilight Forest
 | Achievement | Title       | Rarity |
 | ----------- | ----------- | ------ |
