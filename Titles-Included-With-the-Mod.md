@@ -31,7 +31,7 @@ Titles that are unlocked by completing a corresponding achievement.
 | Achievement | Title       | Rarity |
 | ----------- | ----------- | ------ |
 | Isn't it Iron Pick | Miner [Player]       | Common |
-| Suit Up | Armorer        | Common |
+| Suit Up | Armorer [Player]       | Common |
 | Not Today, Thank You | Shield Bearer/Shield Maiden [Player]        | Common |
 | Enchanter | [Player], the Enchanter/the Enchantress       | Common |
 | The End? | [Player], the Puddle Jumper       | Common |
