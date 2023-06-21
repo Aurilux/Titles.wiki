@@ -100,10 +100,23 @@ These are achievement-unlocked titles for a small number of popular mods.
 ## Twilight Forest
 | Achievement | Title       | Rarity |
 | ----------- | ----------- | ------ |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Consummate Baaahs | [Player], the Multicolored| Common |
+| We Do a Little Trolling | Troll Slayer [Player] | Common |
+| Time To Even The Scales | Naga Slayer [Player] | Uncommon |
+| Bring Out Your Dead | Lich Slayer [Player] | Uncommon |
+| Alpha Fur | Yeti Slayer [Player] | Uncommon |
+| Clear Skies | Queen Slayer [Player]| Uncommon |
+| Carminite Acclimation | Knight Slayer [Player]| Uncommon |
+| Something Strange in Towerwood | Ur-Ghast Slayer [Player]| Uncommon |
+| Breaking the Maze | Vault Breaker [Player] | Rare |
+| Gallons of Blood and Tears | [Player], the Flame-forged | Rare |
 ## Immersive Engineering
 | Achievement | Title       | Rarity |
 | ----------- | ----------- | ------ |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Birds on a Wire | [Player], the Live Wire | Common |
+| Windmill for the land | [Player], the Tilted | Common |
+| FloodLight | [Player], the Illuminated | Common |
+| Luck of the Draw | Gambler [Player] | Rare |
+| Grunt Birthday Party | Party Popper [Player] | Rare |
+| GIGA...DRILL...BREAKER!!! | [Player], the Heaven-Piercer | Rare |
+| Diggy Diggy Hole | [Player], the Quarrier | Rare |
