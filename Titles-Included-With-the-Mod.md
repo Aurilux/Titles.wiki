@@ -38,14 +38,20 @@ Titles that are unlocked by completing a corresponding achievement.
 | Zombie Doctor |  Story | Purifier [Player]        | Uncommon |
 | The Parrots and the Bats | Husbandry | Rancher [Player]        | Common |
 | Fishy Business | Husbandry | Fisherman [Player]        | Common |
+| Glow and Behold! | Husbandry | [Player], the Glowing        | Common |
 | Two by Two  | Husbandry | Shepherd [Player]        | Rare |
 | A Complete Catalogue | Husbandry | [Player], the Ailurophile        | Rare |
 | A Balanced Diet  | Husbandry | [Player], the Epicure        | Rare |
 | Serious Dedication | Husbandry | [Player], the Green Thumb        | Rare |
 | Monster Hunter  | Adventure | Huntsman/Huntress [Player]        | Common |
+| Is It a Bird?  | Adventure | [Player], the Onlooker        | Common |
 | What a Deal! | Adventure |  Haggler [Player]        | Common |
 | Take Aim  | Adventure |  Bowman [Player] | Common |
 | Caves & Cliffs   | Adventure |  [Player], the Base Jumper        | Common |
+| Light as a Rabbit   | Adventure |  [Player], the Light-footed       | Common |
+| Surge Protector   | Adventure |  [Player], the Shocking      | Common |
+| Is It a Balloon?  | Adventure | [Player], the Watcher | Common |
+| Is It a Plane?  | Adventure | [Player], the Beholder | Common |
 | Postmortal | Adventure |  [Player], the Deathless        | Uncommon |
 | Hired Help  | Adventure |  [Player], the Samaritan        | Uncommon |
 | Hero of the Village  | Adventure |  Defender [Player]        | Rare |
