@@ -101,6 +101,7 @@ These are achievement-unlocked titles for a small number of popular mods.
 | Mythologia's End   | [Player], the Exhibitionist      | Rare |
 | That's Why I Baked Bread  | [Player], the Midgardian Baker      | Rare |
 | Invader Girl   | Stockpiler [Player]       | Rare |
+| A Tale of Six Trillion Years and a Night   | Worldbreaker [Player]       | Rare |
 | Decorator   | [Player], the Rosy       | Rare |
 | A Fake, Fake Psychotropic   | [Player], the Babylonian       | Rare |
 ## Twilight Forest
@@ -108,20 +109,20 @@ These are achievement-unlocked titles for a small number of popular mods.
 | ----------- | ----------- | ------ |
 | Consummate Baaahs | [Player], the Multicolored| Common |
 | We Do a Little Trolling | Troll Slayer [Player] | Common |
+| I'm on Cloud Nine | Giant Slayer [Player] | Common |
 | Time To Even The Scales | Naga Slayer [Player] | Uncommon |
 | Bring Out Your Dead | Lich Slayer [Player] | Uncommon |
-| Alpha Fur | Yeti Slayer [Player] | Uncommon |
-| Clear Skies | Queen Slayer [Player]| Uncommon |
-| Carminite Acclimation | Knight Slayer [Player]| Uncommon |
-| Something Strange in Towerwood | Ur-Ghast Slayer [Player]| Uncommon |
+| Clear Skies | Queen Slayer [Player] | Uncommon |
+| Full Mettle Alchemist | [Player], the Resilient | Rare |
 | Breaking the Maze | Vault Breaker [Player] | Rare |
 | Gallons of Blood and Tears | [Player], the Flame-forged | Rare |
 ## Immersive Engineering
 | Achievement | Title       | Rarity |
 | ----------- | ----------- | ------ |
 | Birds on a Wire | [Player], the Live Wire | Common |
+| Time to Tinker | Tinkerer [Player] | Common |
 | Windmill for the land | [Player], the Tilted | Common |
-| FloodLight | [Player], the Illuminated | Common |
+| Moonshine! | [Player], the Bootlegger | Common |
 | Luck of the Draw | Gambler [Player] | Rare |
 | Grunt Birthday Party | Party Popper [Player] | Rare |
 | GIGA...DRILL...BREAKER!!! | [Player], the Heaven-Piercer | Rare |
