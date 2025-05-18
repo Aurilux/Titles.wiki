@@ -1,20 +1,19 @@
-Welcome to the Titles wiki! This wiki shows you how to add your own titles. Click on the page on the sidebar that corresponds with your Minecraft version to see detailed info about the features of the mod.
+# What is Titles?
+Titles is a utility and vanity mod that adds unlockable titles that can be displayed next to a player's nametag. Titles is fully customizable, allowing server owners and modpack makers to remove or modify titles already provided in the mod and to add their own. Mod authors can also add their own titles for their mods. It was originally inspired by iChun's [Hats](https://www.curseforge.com/minecraft/mc-mods/hats) mod.
 
-# Tips and Tricks
-To make it easier to add Titles to your modpack, here are a few suggestions to make it easier.
+<a href="https://imgur.com/Xo8j51U"><img src="https://i.imgur.com/Xo8j51U.png" title="source: imgur.com" width=480/></a>
 
-## Adding Custom Titles
-When you first begin to add custom titles to your modpack
+# The Basics
+Titles are unlocked in one of four ways:
+1. By completing advancements. This is the most common method.
+2. Through commands. Titles doesn't include any unlocked this way by default. It is meant to be used by modpack makers.
+3. As loot. Titles with this unlock option have a chance of generating as a villager trade.
+4. Granted by default. These are titles available to everyone without needing to meet another condition, such as the ones above.
 
-## Game Crashing
-Before you submit an issue on Github or the Discord about Minecraft crashing, we need to test a few steps to identify if Titles is actually the problem.
+### Selection GUI
+The title selection GUI is where you select which title you want displayed next to your nametag. The default keybind to open the GUI is 't'.
 
-### Step 1
-The first test is to remove Titles from your mod list and then try again. If it still crashes, then it's not Titles causing the crash, otherwise it is likely Titles. If so, move to Step 2.
+<a href="https://imgur.com/S0Lc6pL"><img src="https://i.imgur.com/S0Lc6pL.png" title="source: imgur.com" width=480/></a>
 
-### Step 2
-If it crashes only while Titles is active we need to do a few more tests to identify if Titles really is the culprit. First try to run your game with no mods to make sure it's not something else with your setup. If that works, then try to run it with Titles as the ONLY active mod. If that works without crashing then it sounds like an incompatibility with another mod, and go to Step 3.
-
-### Step 3
-Probably the most tedious step, but is needed to figure out which mod, or mods, along with Titles is causing your game to crash. It involves the strategy of dividing your current mods in half, i.e. making sure only half of your mods are active, along with Titles and testing it by running the game again. If the active half doesn't crash, then test the other half. If that half crashes, repeat the process again, dividing the active mods in half and testing them with Titles, eventually deducing it down to Titles and one other mod.
-
+### Rarity
+As you'll notice from the image above, some titles are different colors. Those are titles that have a different rarity. Currently, there are four title rarities in the game, which matches Minecraft's item rarities: common, uncommon, rare, epic. Epic rarity is currently reserved for contributors such as notable people in the community and Patreon patrons.
