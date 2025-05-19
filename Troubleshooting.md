@@ -25,7 +25,7 @@ So just make sure all the lines that begin with "//" are removed from the title 
 If you are using commands to add or remove your custom titles, but don't see them in the list, try finding them by searching for "titles:[custom_title_name]". Each title added by their own mod are prefixed with their mod ID to prevent naming conflicts, i.e. botania:flower_pickup. To align with that strategy and other functions of the mod such as searching, the "titles:" prefix is added to all custom titles.
 
 # Illegal Character in JSON title
-Vanilla Minecraft will only accept jsons that have file names with acceptable characters. They are a-z, A-Z, 0-9, and ".", "-", and "_". If it finds any of those characters in the json's file name, it will ignore the entire json.
+Vanilla Minecraft will only accept jsons that have file names with acceptable characters. They are a-z, A-Z, 0-9, and ".", "-", and "_". If it finds any other characters in the json's file name, it will ignore the entire json.
 
 # Missing or Incorrect pack.mcmeta File
 Each datapack requires a pack.mcmeta file to work. What it should look like, plus which "pack_format" it should be is explained [here](https://minecraft.fandom.com/wiki/Data_pack).
