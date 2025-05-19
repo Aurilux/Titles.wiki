@@ -30,5 +30,10 @@ Vanilla Minecraft will only accept jsons that have file names with acceptable ch
 # Missing or Incorrect pack.mcmeta File
 Each datapack requires a pack.mcmeta file to work. What it should look like, plus which "pack_format" it should be is explained [here](https://minecraft.fandom.com/wiki/Data_pack).
 
-# Removing a Title
-Just like with advancements, to remove a title include a json in your datapack named exactly the same as the title you want removed, but remove all the values in the curly brackets (these {}).
+# Mod Conflicts
+You might have another mod that interferes with Titles, with a common symptom being that your title doesn't show up next to your name in chat. One frequent culprit is the FTBUtilities mod distributed with most FTB modpacks and some third-party modpacks. Fortunately, it has a config option you can disable which will fix this:
+```config
+# Adds chat colors/rank-specific syntax.
+B:override_chat=true
+```
+Just set that value to false and it should work as expected.
